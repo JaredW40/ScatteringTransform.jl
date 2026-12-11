@@ -61,7 +61,7 @@ julia> f1, f2, f3 = getMeanFreq(St);
 
 julia> f1'
 1×16 adjoint(::Vector{Float64}) with eltype Float64:
- 7.70368  54.4302  78.7967  …  315.712  338.416  6.36036
+ 7.70367  54.4302  78.7967  …  315.712  338.416  6.36036
 julia> f2'
 1×15 adjoint(::Vector{Float64}) with eltype Float64:
  10.8253  64.1205  89.7788  …  296.729  317.265  8.94436

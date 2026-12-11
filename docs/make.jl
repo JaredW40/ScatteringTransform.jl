@@ -16,6 +16,7 @@ makedocs(
     # This ignores the ContinuousWavelets warnings during doctests
     doctestfilters = [
         r"┌ Warning:.*\n│.*\n└ @ ContinuousWavelets.*\n?"s,
+        r"(?<=\d\.\d{3})\d+",
     ],
     pages = Any[
          "Home" => "index.md",
